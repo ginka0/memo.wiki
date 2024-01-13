@@ -1,4 +1,27 @@
 ## nodenvとは
 Node.jsのバージョンを管理するためのバージョン管理ツール
-## 現在のNode.jsのバージョンを確認
-`% node -v`
+
+## homebrewでインストール
+```
+brew install nodenv
+```
+
+## nodenvのバージョンを表示
+```
+nodenv -v
+```
+
+## インストール可能なnodeの一覧を表示
+```
+nodenv install --list 
+```
+
+## 指定バージョンのNodeをインストール ※18.12.0を指定した例
+```
+nodenv install 18.12.0 
+```
+### インストールしたバージョンの確認
+```
+nodenv versions
+```
+
