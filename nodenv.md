@@ -16,12 +16,13 @@ nodenv -v
 nodenv install --list 
 ```
 
-## 指定バージョンのNodeをインストール ※18.12.0を指定した例
+## 指定バージョンのNodeをインストール
 ```
-nodenv install 18.12.0 
+nodenv install 18.12.0
 ```
+[^1]: 18.12.0を指定した例
+
 ### インストールしたバージョンの確認
 ```
 nodenv versions
 ```
-
