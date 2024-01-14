@@ -21,3 +21,5 @@ npm init
 npm i パッケージ
 ```
 
+## 公式
+[npmドキュメント](https://docs.npmjs.com/)
