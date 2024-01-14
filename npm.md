@@ -21,5 +21,10 @@ npm init
 npm i パッケージ
 ```
 
+## グローバルにインストールしたパッケージの一覧を表示する
+```
+npm list -g
+```
+
 ## 公式
 [npmドキュメント](https://docs.npmjs.com/)
