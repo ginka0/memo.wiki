@@ -57,3 +57,8 @@ nodenv local 18.12.0
 ```
 nodenv local 18.12.0
 ```
+
+## インストールリストにnodeの最新バージョンを追加する（Homebrew版）
+```
+brew upgrade node-build
+```
