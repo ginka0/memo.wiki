@@ -34,7 +34,6 @@ nodenv versions
 
 ## nodeをアンインストール
 ```
-
 nodenv uninstall 18.12.0
 ```
 
