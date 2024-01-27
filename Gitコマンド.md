@@ -111,3 +111,8 @@ git diff --cached
 ```
 git log
 ```
+
+## リモートリポジトリのURL情報を確認する。
+```
+git remote -v
+```
