@@ -1,3 +1,33 @@
+## Gitの設定をする。
+ホームディレクトリの.gitconfigファイルに設定する。
+```
+git config --global 設定項目名 設定値
+```
+設定値の一覧を確認する。
+```
+git config --list
+```
+特定の設定値を確認する。
+```
+git config 設定項目名
+```
+ユーザー名を設定する。
+```
+git config --global user.name ユーザー名
+```
+メールアドレスを設定する。
+```
+git config --global user.email メールアドレス
+```
+Visual Studio Codeを設定する。
+```
+git config --global core.editor "code --wait"
+```
+標準ブランチ名を設定する。
+```
+git config --global init.defaultBranch デフォルトブランチ名
+```
+
 ## ローカルリポジトリを作成する。
 ```
 git init
