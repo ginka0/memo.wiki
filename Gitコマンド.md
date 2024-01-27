@@ -3,6 +3,10 @@
 ```
 git config --global 設定項目名 設定値
 ```
+設定を削除する。
+```
+git config --global --unset 設定項目名
+```
 設定値の一覧を確認する。
 ```
 git config --list
