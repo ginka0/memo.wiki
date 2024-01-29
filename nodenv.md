@@ -54,7 +54,7 @@ nodenv local 18.12.0
 
 ## localの設定を確認
 ```
-nodenv local 18.12.0
+nodenv local
 ```
 
 ## インストールリストにnodeの最新バージョンを追加する（Homebrew版）
