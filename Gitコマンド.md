@@ -136,6 +136,11 @@ git log
 git branch ブランチ名
 ```
 
+## ブランチを削除する。
+```
+git branch -d ブランチ名
+```
+
 ## ブランチを切り替える。
 ```
 git checkout ブランチ名
