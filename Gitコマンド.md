@@ -39,7 +39,7 @@ git init
 
 ## リモートリポジトリをクローンする。
 ```
-git clone クローン用リポジトリ
+git clone クローン用URL
 ```
 
 ## git add前の変更を取り消す
